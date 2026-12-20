@@ -17,8 +17,10 @@ public class ToolController {
     @GetMapping("/calc")
     public String calc(@RequestParam String q) {
         return chatClient.prompt()
-                .system("You are a helpful assistant. Use tools only when they are "
-                        + "clearly needed. For general knowledge questions, answer directly.")
+                .system("You are a helpful assistant. "
+                        + "For ANY arithmetic calculation, ALWAYS use the provided tools, "
+                        + "never calculate yourself, even for simple numbers. "
+                        + "For general knowledge questions, answer directly without tools. /no_think")
                 .user(q)
                 .tools(new CalculatorTools())   // 👈 AI ko tool diya
                 .call()
