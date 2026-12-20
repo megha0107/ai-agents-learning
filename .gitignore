@@ -15,3 +15,22 @@ buildNumber.properties
 .project
 # JDT-specific (Eclipse Java Development Tools)
 .classpath
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+
+# Build output
+target/
+
+# Secrets (API keys kabhi commit nahi karni)
+.env
+*.env
+application-local.properties
