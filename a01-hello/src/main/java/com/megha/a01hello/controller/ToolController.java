@@ -1,5 +1,6 @@
-package com.megha.a01hello;
+package com.megha.a01hello.controller;
 
+import com.megha.a01hello.tools.CalculatorTools;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;

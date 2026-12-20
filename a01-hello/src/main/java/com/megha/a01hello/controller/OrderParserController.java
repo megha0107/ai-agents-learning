@@ -1,4 +1,4 @@
-package com.megha.a01hello;
+package com.megha.a01hello.controller;
 
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.ai.ollama.api.OllamaChatOptions;

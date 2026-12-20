@@ -1,4 +1,4 @@
-package com.megha.a01hello;
+package com.megha.a01hello.tools;
 
 import org.springframework.ai.tool.annotation.Tool;
 
