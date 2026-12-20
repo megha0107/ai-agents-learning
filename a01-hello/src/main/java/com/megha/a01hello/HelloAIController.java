@@ -1,4 +1,4 @@
-package com.megha.a01_hello;
+package com.megha.a01hello;
 
 
 import org.springframework.ai.chat.client.ChatClient;
